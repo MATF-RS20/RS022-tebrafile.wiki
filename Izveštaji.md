@@ -1,9 +1,10 @@
 Welcome to the RS022-tebrafile wiki!
 
 
-#Sadržaj
+# Sadržaj
 
 1.[Izveštaj](#1izveštaj)  
+2.[Izveštaj](#2izveštaj)  
 
 
 
@@ -16,3 +17,22 @@ na kraju smo našli source verziju dela QT4 koji ima potreban api i ručno ga ko
 Uspeli smo da uspostavimo vezu samo na server koji ne zahteva 'credentials', trebalo bi ubrzo da popravimo to.
 
 ![](https://github.com/MATF-RS20/RS022-tebrafile/blob/master/screenshots/window_01.png)
+
+
+## 2.izveštaj
+>- Izmenjen malo GUI
+>- Dodata opcija za konekciju na server i logovanje.
+>- Listanje sadzraja pocetnog direktorijuma u konzolu.
+>- Implementiran custom InputDialog klasa, jer QT klasa omogućava isključivo jedan QLineEdit
+
+*TODO*
+>- Prebaciti izlistavanje direktorijuma iz konzole u listview u GUI-u
+>- Nadamo se dodavanju upload opcije
+
+**Notes** Kod će se deliti na brancheve, da bi clanovi tima mogli da rade delove nezavisno. Bice mergovano nakon sto bude implementiran feature bez bagova(ili sa neprimetnim bagovima :confused:)
+
+##### Bad credentials example
+![](https://github.com/MATF-RS20/RS022-tebrafile/blob/master/screenshots/report_IIa)
+
+##### Successfully connected  
+![](https://github.com/MATF-RS20/RS022-tebrafile/blob/master/screenshots/report_IIb)
