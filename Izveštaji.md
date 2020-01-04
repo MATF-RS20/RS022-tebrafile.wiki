@@ -52,6 +52,7 @@ za prošli samo nije stavljeno jer nismo smeli da stavimo na master granu)
 *TODO*
 >- Otkloniti problem opisan gore,
 >- Dodati download
+>- Dodati listu koja će biti kao stdout za korisnika.
 >- I doterati još par sitnica zbog boljeg korisničkog iskustva
 
 **Notes** Poslednji sadržaj ovog reporta se u momentu pisanja nalazi na nikola_features grani.
