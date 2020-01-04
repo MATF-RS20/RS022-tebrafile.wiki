@@ -5,6 +5,7 @@ Welcome to the RS022-tebrafile wiki!
 
 1.[Izveštaj](#1izveštaj)  
 2.[Izveštaj](#2izveštaj)  
+3.[Izveštaj](#3izveštaj)   
 
 
 
@@ -36,3 +37,26 @@ Uspeli smo da uspostavimo vezu samo na server koji ne zahteva 'credentials', tre
 
 ##### Successfully connected  
 ![](https://github.com/MATF-RS20/RS022-tebrafile/blob/master/screenshots/report_IIb)
+
+
+
+## 3.izveštaj
+Have done:
+>- Ono što je najavljeno u prethodnom reportu, tj. upload i izlistavanje kroz listview (to je bilo gotovo i
+za prošli samo nije stavljeno jer nismo smeli da stavimo na master granu) 
+>- Pored samog listview, moguće je i kretati se kroz server u istom listviewu
+>- Otklonjeni neki bagovi primećeni na prethodnim delovima.
+
+**Problem** Ako se pokuša upload i dobije se permission denied, dolazi do nepravilnog ponašanja listview-a.
+
+*TODO*
+>- Otkloniti problem opisan gore,
+>- Dodati download
+>- I doterati još par sitnica zbog boljeg korisničkog iskustva
+
+**Notes** Poslednji sadržaj ovog reporta se u momentu pisanja nalazi na nikola_features grani.
+
+#### Trenutno stanje  
+
+![](https://github.com/MATF-RS20/RS022-tebrafile/blob/nikola_patches/screenshots/upload_ftp.gif)
+![](https://github.com/MATF-RS20/RS022-tebrafile/blob/nikola_patches/screenshots/upload_with_list.gif)
