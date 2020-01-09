@@ -6,6 +6,7 @@ Welcome to the RS022-tebrafile wiki!
 1.[Izveštaj](#1izveštaj)  
 2.[Izveštaj](#2izveštaj)  
 3.[Izveštaj](#3izveštaj)   
+4.[Izveštaj](#4izveštaj)   
 
 
 
@@ -50,7 +51,7 @@ za prošli samo nije stavljeno jer nismo smeli da stavimo na master granu)
 **Problem** Ako se pokuša upload i dobije se permission denied, dolazi do nepravilnog ponašanja listview-a.
 
 *TODO*
->- Otkloniti problem opisan gore,
+>- Otkloniti problem opisan gore
 >- Dodati download
 >- Dodati listu koja će biti kao stdout za korisnika.
 >- I doterati još par sitnica zbog boljeg korisničkog iskustva
@@ -61,3 +62,35 @@ za prošli samo nije stavljeno jer nismo smeli da stavimo na master granu)
 
 ![](https://github.com/MATF-RS20/RS022-tebrafile/blob/nikola_patches/screenshots/upload_ftp.gif)
 ![](https://github.com/MATF-RS20/RS022-tebrafile/blob/nikola_patches/screenshots/upload_with_list.gif)
+
+
+
+## 4.izveštaj
+Have done:
+>- Velika refaktoracija koda (ako ste gledali do sad kod sve je prebačeno u oop, što je trebalo uraditi dosta ranije)
+>- Popravljen bag sa permission denied iz prošlog reporta
+>- Dodat download
+>- Paralelni upload i download
+>- Napravljen loger(stdout) za ispis značajnijih poruka
+>- Popravljeni sitni bagovi
+
+**Notes** Postojao je problem kod upload opcije jer nismo uspeli da uhvatimo signal da je upload gotov iako je
+fajl na server otpremljen, pa nismo mogli da ispišemo u logeru tu poruku. Nakon par dana [Ana](https://github.com/erlierine) je rešila problem :nerd_face: 
+
+*TODO*
+>- Doterati loger (problem sa fontovima i bojom)
+>- Dodati mkdir
+>- Hvatati još neke bitne događaje i izveštavati korisnike o tome u logeru
+>- I doterati još gui
+>- Cancel operacije
+
+
+
+#### Trenutno stanje  
+
+
+##### Upload example
+![](https://github.com/MATF-RS20/RS022-tebrafile/blob/master/screenshots/upload4.gif)
+##### Download example
+![](https://github.com/MATF-RS20/RS022-tebrafile/blob/master/screenshots/download4.gif)
+
