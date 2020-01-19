@@ -106,5 +106,5 @@ Have done:
 **Notes** generisana je i dokumentacija korišćenjem Doxygen-a
 
 #### Trenutno stanje  
-![](https://user-images.githubusercontent.com/26300620/72688999-02742080-3b0d-11ea-95a7-36f4c56db9ea.gif)
+![](https://user-images.githubusercontent.com/26300620/72689095-0b192680-3b0e-11ea-9f5e-474234f9a8ff.gif)
 
