@@ -7,6 +7,7 @@ Welcome to the RS022-tebrafile wiki!
 2.[Izveštaj](#2izveštaj)  
 3.[Izveštaj](#3izveštaj)   
 4.[Izveštaj](#4izveštaj)   
+5.[Izveštaj](#5izveštaj) 
 
 
 
@@ -93,4 +94,17 @@ fajl na server otpremljen, pa nismo mogli da ispišemo u logeru tu poruku. Nakon
 ![](https://github.com/MATF-RS20/RS022-tebrafile/blob/master/screenshots/upload4.gif)
 ##### Download example
 ![](https://github.com/MATF-RS20/RS022-tebrafile/blob/master/screenshots/download4.gif)
+
+## 5.izveštaj
+Have done:
+>- Odrađene male izmene gui-a (reorganizacija i dodavanje novog prozora)
+>- Dopunjene poruke za ispis u loger i doteran ispis
+>- Dodata operacija search
+>- Povezane operacije search i download tako da nađeni fajlovi mogu i da se preuzmu
+>- Dodat cancel za download
+
+**Notes** generisana je i dokumentacija korišćenjem Doxygen-a
+
+#### Trenutno stanje  
+![](https://user-images.githubusercontent.com/26300620/72688999-02742080-3b0d-11ea-95a7-36f4c56db9ea.gif)
 
